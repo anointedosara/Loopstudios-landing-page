@@ -79,7 +79,7 @@ const handleOpenNav = () => {
 open.addEventListener("click", handleOpenNav);
 
 const handleCloseNav = () => {
-  document.body.style.overflow = "auto";
+  document.body.style.overflow = "scroll";
    nav.classList.remove("showNav")
   open.classList.add("show")
   close.classList.remove("show")
